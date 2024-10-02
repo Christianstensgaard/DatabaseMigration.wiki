@@ -1,1 +1,1 @@
-De
+Student project for Development of database
