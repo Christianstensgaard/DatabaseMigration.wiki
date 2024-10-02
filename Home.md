@@ -19,10 +19,3 @@
     c. This will create a callbackScript.sql that can be used to run the callback for the different tables.
 
   after run the script inside the chain, used for the product.
-
-//NOTE:
-  I've not created the script to finish, but inside the script more checks for the rollback could be
-  created like making a backup, or other checks before creating the script. generel it's better to auto
-  generate some scripts, instead of trusting the use to do it.
-
-  so this is a simple demostration of how this could be created.
